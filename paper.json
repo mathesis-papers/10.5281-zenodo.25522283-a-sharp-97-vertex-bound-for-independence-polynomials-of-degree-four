@@ -29,9 +29,9 @@
         "name": "The Omega Institute"
       }
     ],
-    "concept_doi": null,
+    "concept_doi": "10.5281/zenodo.25522283",
     "current_version": 1,
-    "doi": null,
+    "doi": "10.5281/zenodo.25522284",
     "kind": "note",
     "lean_source": {
       "revision": "12138f3d7381f30317d3a87b71e1aa673345c646",

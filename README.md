@@ -5,13 +5,15 @@
 Suppose a graph has independence number four and its independence polynomial has a simple zero at minus one. How small can the graph be if the quotient by 1+x has a nonpositive quadratic coefficient? We prove that the minimum is 97 vertices and that the unique minimizer is the join of an 81-vertex clique with four disjoint 4-vertex cliques. The proof translates the sign condition into a comparison of triangles and four-cliques in the complement.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25522284](https://doi.org/10.5281/zenodo.25522284)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25522283](https://doi.org/10.5281/zenodo.25522283)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd?version=1)
 
 ## How to cite
 
-Wenlin Zhang, The Omega Institute (2026). A sharp 97-vertex bound for independence polynomials of degree four. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd?version=1
+Wenlin Zhang, The Omega Institute (2026). A sharp 97-vertex bound for independence polynomials of degree four. Mathesis, version 1. https://doi.org/10.5281/zenodo.25522284
 
 ## Statement progress
 
