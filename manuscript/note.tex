@@ -1,0 +1,181 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\hypersetup{pdftitle={A sharp 97-vertex bound for independence polynomials of degree four},pdfauthor={Wenlin Zhang, The Omega Institute},pdfsubject={Mathematics, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp 97-vertex bound for\\independence polynomials of degree four}
+\author{Wenlin Zhang\thanks{National University of Singapore and Chrono AI, Singapore.
+\href{https://orcid.org/0009-0005-2414-7968}{ORCID 0009-0005-2414-7968}.}
+\and The Omega Institute\thanks{The Omega Institute is an independent research institute within Chrono AI.}}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Suppose a graph has independence number four and its independence
+polynomial has a simple zero at minus one. How small can the graph be
+if the quotient by \(1+x\) has a nonpositive quadratic coefficient?
+We prove that the minimum is 97 vertices and that the unique minimizer
+is the join of an 81-vertex clique with four disjoint 4-vertex cliques.
+The proof translates the sign condition into a comparison of triangles
+and four-cliques in the complement.
+\end{abstract}
+
+\section{From the sign question to a minimum}
+
+For a finite simple graph \(G\), write \(P_G(x)=\sum_{j\ge0}i_jx^j\),
+where \(i_j\) counts independent sets of size \(j\), including the
+empty set. Its degree is the independence number \(\alpha(G)\).
+If the multiplicity of \(-1\) is \(\alpha(G)-3\), write
+\[
+ P_G(x)=(1+x)^{\alpha(G)-3}(1+ax+bx^2+cx^3).
+\]
+Bhardwaj et al.\ \cite[Remark 4.4]{B} asked whether \(b>0\).
+The public construction in \cite{prior} already gives a negative
+answer, including a graph of order 113 with \(b=-5\).
+We determine the smallest order at which positivity can fail when
+\(\alpha(G)=4\).
+
+Write \(H\vee J\) for the join, which adds all edges between disjoint
+graphs \(H,J\), and \(rK_t\) for \(r\) disjoint copies of a clique of
+order \(t\).
+
+\begin{theorem}\label{bound}
+Suppose \(\alpha(G)=4\) and \(-1\) is a simple root of \(P_G\).
+If \(b\le0\), then \(G\) has at least \(97\) vertices. Equality holds
+precisely for \(G\cong K_{81}\vee 4K_4\), where \(b=0\).
+\end{theorem}
+
+To see how this graph arises, consider the join \(K_s\vee 4K_t\)
+for \(t\ge2\). Any independent set meeting \(K_s\) is a singleton.
+Otherwise each of the four cliques independently contributes either
+nothing or one vertex. Thus \(P_G(x)=(1+tx)^4+sx\), and
+\(P_G(-1)=0\) forces \(s=(t-1)^4\). Dividing by \(1+x\) and
+comparing the top two coefficients gives \(b=4t^3-t^4\).
+For \(t=4\) this gives
+\[
+ (1+4x)^4+81x=(1+x)(1+96x+256x^3).
+\]
+The cubic takes value \(-351\) at \(-1\), so the root is simple.
+The coefficients \(1,97,96,256,256\) also fail unimodality.
+
+\section{The lower bound and its equality case}
+
+\begin{proof}[Proof of Theorem~\ref{bound}]
+Let \(n=|V(G)|\). In the complement \(H=\overline G\) let \(E,T,F\)
+denote the counts of edges, triangles and four-cliques, respectively.
+They equal \(i_2,i_3,i_4\), and the largest clique has size four.
+Comparing coefficients in
+\[
+ 1+nx+Ex^2+Tx^3+Fx^4=(1+x)(1+ax+bx^2+cx^3)
+\]
+gives \(c=F,\ b=T-F,\ a=E-b\) and \(n=1+E-b\).
+
+We use the graph Maclaurin inequalities
+\cite[eq.~(2)]{AS} in the form
+\[
+ T\ge4F^{3/4},\qquad E\ge6F^{1/2}.
+\]
+Here is a direct argument for these two estimates. Fix \(j=2\) or \(3\).
+Give each vertex weight one and count a clique by the product of
+its vertex weights. Denote the resulting sums by \(W_j,W_4\).
+Choose two nonadjacent vertices \(u,v\) of positive weight if possible. Both sums
+are affine in their two weights with no mixed term.
+If a weight has zero coefficient in \(W_j\), it also has zero
+coefficient in \(W_4\), since a positive four-clique through that
+vertex would contain a positive \(j\)-clique through it. Set that
+weight to zero. Otherwise vary the two weights on the segment in
+the nonnegative quadrant keeping \(W_j\) constant. At one endpoint
+\(W_4\) does not decrease and one weight vanishes.
+
+Each step reduces the support. At termination it is a clique,
+necessarily of size four since \(W_4\ge F>0\). For these four weights
+the geometric mean of their \(\binom4j\) products of size \(j\)
+is \(W_4^{j/4}\), as each weight occurs in \(\binom3{j-1}\) products.
+The arithmetic mean is at least this large. Since \(W_j\) was
+preserved, the claimed inequalities follow.
+
+Now \(b\le0\) implies \(F\ge T\ge4F^{3/4}\), whence
+\(F\ge256\). Thus \(E\ge96\) and \(n=1+E-b\ge97\).
+Equality requires \(b=0\), \(E=96\) and \(T=F=256\).
+In particular \(36F=E^2\). Apply the equality statement of
+Arag\~ao and Souza \cite[Theorem 1.1]{AS} with \(s=2,q=4\).
+In their inequality every four-clique lies in a largest containing
+clique of size four, so its contribution is
+\(\binom42^2/\binom44=36\). We therefore have equality, and the
+subgraph induced by the vertices on edges is complete multipartite
+with equal part sizes. There are four parts because the clique
+number is four. The part size \(h\) satisfies \(6h^2=96\), so
+\(h=4\). The other \(97-16=81\) vertices of \(H\) are isolated.
+Taking complements gives the asserted graph, whose polynomial was
+verified above.
+\end{proof}
+
+\section{Earlier examples and the formal disproof}
+
+Levit and Mandrescu \cite[pp.~2--3]{LM} considered the join of
+\(K_{25}\) with \(K_3\sqcup K_4\sqcup 2K_5\) in a study of
+unimodality. Its polynomial at \(-1\) is \(2\cdot3\cdot4^2-25=71\).
+Changing the joining clique to \(K_{96}\) gives the example
+in \cite{prior}. Indeed,
+\[
+ (1+3x)(1+4x)(1+5x)^2+96x=(1+x)(1+112x-5x^2+300x^3).
+\]
+The quotient at \(-1\) is \(-416\).
+
+The \href{https://github.com/lean4human/L4H-20261211-055740-7F4B-CubicIndependenceQuotientHasPositiveQuadraticCoefficient/blob/2d5d3d003de1fa00b96ac10cf33de7de30cdef70/lean/targets/proposition/Target.lean}{Lean4Human statement} concerns all finite
+simple graphs with multiplicity \(\alpha(G)-3\). The
+\href{https://github.com/lean4human/L4H-20261211-055740-7F4B-CubicIndependenceQuotientHasPositiveQuadraticCoefficient/blob/12138f3d7381f30317d3a87b71e1aa673345c646/lean/proofs/proposition/Solution.lean}{checked Lean disproof} uses the equal-clique
+construction above with \(t=5\). Its polynomial is
+\[
+ (1+5x)^4+256x=(1+x)(1+275x-125x^2+625x^3).
+\]
+Here the quotient is \(-1024\) at \(-1\), so this gives a strictly
+negative quadratic coefficient on 276 vertices. The minimum and uniqueness
+in Theorem~\ref{bound} are separate deductions. The theorem allows
+\(b=0\) and makes no claim about the minimum for \(b<0\) or other
+independence numbers.
+
+\paragraph{Acknowledgements.}
+Wenlin Zhang (\href{https://github.com/lean4human/L4H-20261211-055740-7F4B-CubicIndependenceQuotientHasPositiveQuadraticCoefficient/pull/2}{\texttt{@AlyciaBHZ}}) submitted the Lean
+proof with Codex (GPT-5) and prepared this note with Codex.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{B} O. P. Bhardwaj, T. Chau, S. Ikram, G. Lather, V. Nanjangud and
+C. Venugopal, \emph{Multiplicity of negative one of independence
+polynomials of graphs},
+\href{https://arxiv.org/abs/2607.08480v1}{arXiv:2607.08480v1} (2026).
+\bibitem{prior} \texttt{@ElonSG},
+\href{https://github.com/the-omega-institute/trureturing/issues/26718}{trureturing issue 26718},
+and \texttt{@loning},
+\href{https://github.com/the-omega-institute/trureturing-experiments/blob/89b94d41946d5eb39db340191ed97f9ae038f3d7/docs/reports/2607.08480v1-remark-4.4-negative-quadratic-coefficient/README.md}{\emph{Negative quadratic coefficient in the cubic independence quotient}},
+public computational record, 5 November 2026.
+\bibitem{AS} L. Arag\~ao and V. Souza,
+\emph{Localised graph Maclaurin inequalities},
+Ann. Comb. \textbf{28} (2024), 1021--1033.
+\href{https://doi.org/10.1007/s00026-023-00672-0}{doi:10.1007/s00026-023-00672-0}.
+Numbering follows \href{https://arxiv.org/abs/2301.13189v1}{arXiv:2301.13189v1}.
+\bibitem{LM} V. E. Levit and E. Mandrescu,
+\emph{Independence polynomials of well-covered graphs: generic counterexamples for the unimodality conjecture},
+\href{https://arxiv.org/abs/math/0309151v1}{arXiv:math/0309151v1} (2003).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Wenlin Zhang and The Omega Institute.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

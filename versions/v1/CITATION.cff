@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sharp 97-vertex bound for independence polynomials of degree four"
+authors:
+  - name: "Wenlin Zhang"
+  - name: "The Omega Institute"
+date-released: "2026-12-22"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd?version=1"
+license: "CC-BY-4.0"

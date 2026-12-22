@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd"
+}

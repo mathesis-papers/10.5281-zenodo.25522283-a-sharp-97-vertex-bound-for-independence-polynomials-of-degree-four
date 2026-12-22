@@ -1,0 +1,70 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 301042,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "dd5bce02619d60c366e5f85bb663db331ca41fe1bc3d389eb09c0872b5897ed6",
+      "sha256": "dd5bce02619d60c366e5f85bb663db331ca41fe1bc3d389eb09c0872b5897ed6"
+    },
+    "source": {
+      "bytes": 4101,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6ed7ffafe40de7a1afbbb1ba9772c80b028cfe1a1350e94f363be696b7ddbb78",
+      "sha256": "6ed7ffafe40de7a1afbbb1ba9772c80b028cfe1a1350e94f363be696b7ddbb78"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Suppose a graph has independence number four and its independence polynomial has a simple zero at minus one. How small can the graph be if the quotient by 1+x has a nonpositive quadratic coefficient? We prove that the minimum is 97 vertices and that the unique minimizer is the join of an 81-vertex clique with four disjoint 4-vertex cliques. The proof translates the sign condition into a comparison of triangles and four-cliques in the complement.",
+    "authors": [
+      {
+        "affiliation": "National University of Singapore and Chrono AI, Singapore",
+        "name": "Wenlin Zhang",
+        "orcid": "0009-0005-2414-7968"
+      },
+      {
+        "affiliation": "Independent research institute within Chrono AI, Singapore",
+        "name": "The Omega Institute"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "12138f3d7381f30317d3a87b71e1aa673345c646",
+      "url": "https://github.com/lean4human/L4H-20261211-055740-7F4B-CubicIndependenceQuotientHasPositiveQuadraticCoefficient/blob/12138f3d7381f30317d3a87b71e1aa673345c646/lean/proofs/proposition/Solution.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 301042,
+      "sha256": "dd5bce02619d60c366e5f85bb663db331ca41fe1bc3d389eb09c0872b5897ed6",
+      "url": "/api/v1/collected-papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T08:18:53.123019329Z",
+    "record": "lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd",
+    "repository_name": "10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four",
+    "source": {
+      "bytes": 4101,
+      "sha256": "6ed7ffafe40de7a1afbbb1ba9772c80b028cfe1a1350e94f363be696b7ddbb78",
+      "url": "/api/v1/collected-papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd/files/source?version=1"
+    },
+    "title": "A sharp 97-vertex bound for independence polynomials of degree four",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T08:18:53.123019329Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd"
+  }
+}
